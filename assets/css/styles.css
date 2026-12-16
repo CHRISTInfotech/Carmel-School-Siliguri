@@ -10443,6 +10443,35 @@ main h4,
 .page-admissions .admission-content-card small {
   color: var(--cs-ink) !important;
 }
+.page-admissions .admission-quick-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .35rem .7rem;
+  border: 1px solid var(--cs-amber);
+  border-radius: .5rem;
+  background: #fff7e5;
+  color: var(--cs-ink);
+  font-size: .875rem;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.page-admissions .admission-quick-link:hover,
+.page-admissions .admission-quick-link:focus-visible {
+  background: #ffedc4;
+  border-color: #a26b12;
+  box-shadow: 0 2px 6px rgba(16, 42, 67, .15);
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-admissions .admission-quick-link {
+    transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+}
+
 .page-admissions .admission-content-card > p,
 .page-admissions .admission-content-card .row p {
   padding-left: 0 !important;
